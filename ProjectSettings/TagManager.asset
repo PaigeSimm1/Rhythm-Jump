@@ -1,0 +1,68 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Ground
+  - Trap
+  - Trigger
+  - Star
+  - SplitScreens
+  - MainScreen
+  - UI
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Trap
+  - ImportantUI
+  - Trigger
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: GravityTrigger
+    uniqueID: 569877871
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Ground
+    uniqueID: 3131413997
+    locked: 0
+  - name: Trap
+    uniqueID: 2234254927
+    locked: 0
+  - name: Star
+    uniqueID: 3703486945
+    locked: 0
+  - name: UI
+    uniqueID: 3175838683
+    locked: 0
+  - name: ImportantUI
+    uniqueID: 2038992111
+    locked: 0
